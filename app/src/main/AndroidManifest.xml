@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="@string/app_name" android:theme="@style/PlanoraTheme"
+        android:icon="@drawable/planora_icon" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".EntryEditor" android:exported="false" />
+        <activity android:name=".MonthlyPlanner" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
